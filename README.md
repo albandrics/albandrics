@@ -7,7 +7,8 @@ I enjoy building practical digital products that combine thoughtful user interfa
 ## About me
 
 - Interested in AI-powered applications, web development, and cybersecurity.
-- Completed learning programs with Tuwaiq Academy and SDAIA.
+- Completed a bootcamp at Tuwaiq Academy in collaboration with Meta.
+- Completed a Vibe Coding program with SDAIA.
 - Passionate about turning ideas into useful, accessible digital experiences.
 
 ## Technologies I've worked with
