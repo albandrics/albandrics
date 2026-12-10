@@ -21,6 +21,7 @@ I enjoy building practical digital products that combine thoughtful user interfa
 | --- | --- | --- |
 | Hisbah · [Live demo](https://hisbah-97wx.vercel.app/) | AI-powered financial operating system concept for institutional events (frontend prototype). My contribution: frontend design and development, using Cursor as an AI-assisted coding tool. | React, TypeScript, Tailwind CSS |
 | [Verify](https://github.com/meshal-11/verify-mvp) · [Live demo](https://verify-mvp-liart.vercel.app) | Collaborative car marketplace MVP focused on safer transactions. My contribution: user interface design. | Next.js, Tailwind CSS, Framer Motion (project stack) |
+| Radea | Chrome extension prototype for detecting and redacting sensitive information in AI prompts. | JavaScript, HTML, CSS, Manifest V3 |
 | [Ofuq Pathfinder](https://github.com/albandrics/ofuq-pathfinder) | Bilingual platform for discovering technology events in Riyadh. | React, TypeScript, Tailwind CSS |
 | [Coffee Shop Cost Chatbot](https://github.com/albandrics/chatbot) | Bilingual AI assistant for exploring estimated coffee shop startup costs. | JavaScript, Node.js, Express, Claude API |
 
