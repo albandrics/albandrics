@@ -18,6 +18,7 @@ I enjoy building practical digital products that combine thoughtful user interfa
 
 | Project | Description | Technologies |
 | --- | --- | --- |
+| Hisbah | AI-powered financial operating system concept for institutional events (frontend prototype). | React, TypeScript, Tailwind CSS |
 | [Ofuq Pathfinder](https://github.com/albandrics/ofuq-pathfinder) | Bilingual platform for discovering technology events in Riyadh. | React, TypeScript, Tailwind CSS |
 | [Coffee Shop Cost Chatbot](https://github.com/albandrics/chatbot) | Bilingual AI assistant for exploring estimated coffee shop startup costs. | JavaScript, Node.js, Express, Claude API |
 
