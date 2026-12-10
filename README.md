@@ -1,4 +1,4 @@
-# Hi, I'm Albandri 👋
+# Hi, I'm Albandri 
 
 **Computer Science Student | AI & Web Development Enthusiast**
 
